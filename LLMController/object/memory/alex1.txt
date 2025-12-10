@@ -1,0 +1,1 @@
+{"Time":1743062613.1671453,"natural_lang":"Now,I have a home at coordinates 349, 69, 389, I need to remember.","id":"self"}

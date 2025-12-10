@@ -1,0 +1,9 @@
+main: icu.zyh111.aicontroller.App
+name: aicontroller
+version: 1.0-SNAPSHOT
+depend: [NBTAPI]
+commands:
+   aictl:
+      description: aictl
+      usage: /<command>
+      permission: yourplugin.yourcommandpermission

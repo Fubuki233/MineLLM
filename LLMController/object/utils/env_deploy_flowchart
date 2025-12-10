@@ -1,0 +1,26 @@
+// 环境部署与展示流程图
+digraph {
+	rankdir=TB size="8,10"
+	dpi=300
+	node [fontname="Noto Sans CJK SC"]
+	edge [fontname="Noto Sans CJK SC"]
+	fontname="Noto Sans CJK SC"
+	ranksep=1
+	nodesep=1
+	A [label="云端环境
+（智能体框架、虚拟环境服务器、MQTT服务器）"]
+	B [label="边缘端环境
+（本地知识库、边缘大模型）"]
+	C [label="端侧环境
+（虚拟环境客户端、ESP32等现实设备）"]
+	D [label="用户指令/任务"]
+	E [label="虚拟人物/现实设备执行"]
+	F [label="任务执行结果展示"]
+	D -> A [label="指令输入/任务下发"]
+	A -> B [label="知识检索/模型推理"]
+	A -> C [label="指令分发/环境交互"]
+	B -> A [label="知识反馈"]
+	C -> E [label="执行动作"]
+	E -> F [label="结果展示"]
+	F -> D [label="用户反馈" style=dashed]
+}

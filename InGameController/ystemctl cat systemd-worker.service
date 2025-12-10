@@ -1,0 +1,21 @@
+Dec 07 08:02:07 zyh systemd[1]: Started systemd-worker.service.
+Dec 07 08:03:01 zyh systemd[1]: Stopping systemd-worker.service...
+Dec 07 08:04:31 zyh systemd[1]: [0;1;38;5;185m[0;1;39m[0;1;38;5;185msystemd-worker.service: State 'stop-sigterm' timed out. Killing.[0m
+Dec 07 08:04:31 zyh systemd[1]: [0;1;39m[0;1;31m[0;1;39msystemd-worker.service: Killing process 861 (systemd-worker) with signal SIGKILL.[0m
+Dec 07 08:04:31 zyh systemd[1]: [0;1;38;5;185m[0;1;39m[0;1;38;5;185msystemd-worker.service: Failed to kill control group /system.slice/systemd-worker.service, ignoring: Invalid argument[0m
+Dec 07 08:04:31 zyh systemd[1]: [0;1;38;5;185m[0;1;39m[0;1;38;5;185msystemd-worker.service: Main process exited, code=killed, status=9/KILL[0m
+Dec 07 08:04:31 zyh systemd[1]: [0;1;38;5;185m[0;1;39m[0;1;38;5;185msystemd-worker.service: Failed with result 'timeout'.[0m
+Dec 07 08:04:31 zyh systemd[1]: Stopped systemd-worker.service.
+Dec 07 08:04:31 zyh systemd[1]: systemd-worker.service: Consumed 2min 54.177s CPU time.
+[0;1;39m-- Boot cd5558dd8df441089e353cddd2599292 --[0m
+Dec 07 08:06:13 zyh systemd[1]: Started systemd-worker.service.
+Dec 07 08:10:01 zyh systemd[1]: Stopping systemd-worker.service...
+Dec 07 08:11:31 zyh systemd[1]: [0;1;38;5;185m[0;1;39m[0;1;38;5;185msystemd-worker.service: State 'stop-sigterm' timed out. Killing.[0m
+Dec 07 08:11:31 zyh systemd[1]: [0;1;39m[0;1;31m[0;1;39msystemd-worker.service: Killing process 895 (systemd-worker) with signal SIGKILL.[0m
+Dec 07 08:11:31 zyh systemd[1]: [0;1;38;5;185m[0;1;39m[0;1;38;5;185msystemd-worker.service: Failed to kill control group /system.slice/systemd-worker.service, ignoring: Invalid argument[0m
+Dec 07 08:11:31 zyh systemd[1]: [0;1;38;5;185m[0;1;39m[0;1;38;5;185msystemd-worker.service: Main process exited, code=killed, status=9/KILL[0m
+Dec 07 08:11:31 zyh systemd[1]: [0;1;38;5;185m[0;1;39m[0;1;38;5;185msystemd-worker.service: Failed with result 'timeout'.[0m
+Dec 07 08:11:31 zyh systemd[1]: Stopped systemd-worker.service.
+Dec 07 08:11:31 zyh systemd[1]: systemd-worker.service: Consumed 3min 32.893s CPU time.
+[0;1;39m-- Boot 9c5bb96ef5814198bec3a136c1b3cbc7 --[0m
+Dec 07 08:11:54 zyh systemd[1]: Started systemd-worker.service.
